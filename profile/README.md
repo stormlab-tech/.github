@@ -39,7 +39,7 @@ StormLab follows a **thick core — thin clients** design. Clients are lightweig
 graph TD
     User[User / Storm Chaser] --> TG[Telegram Client]
     User --> DS[Discord Client]
-    User --> Web[Web Frontend (Coming Soon)]
+    User --> Web["Web Frontend (Coming Soon)"]
 
     TG --> API[StormLab REST API]
     DS --> API
